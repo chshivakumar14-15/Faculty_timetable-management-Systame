@@ -1,0 +1,81 @@
+{
+    "core_subjects": [
+        "COA",
+        "OS",
+        "SE",
+        "DM",
+        "JAVA",
+        "DAA",
+        "AI",
+        "DBMS"
+    ],
+    "general_subjects": [
+        "ES"
+    ],
+    "general_limits": {
+        "ES": 1
+    },
+    "heavy_subjects": {
+        "COA": 2,
+        "OS": 2,
+        "JAVA": 2,
+        "DAA": 2,
+        "AI": 2
+    },
+    "week_structure_template": {
+        "Monday": [
+            "OS",
+            "AI",
+            "DBMS",
+            "COA",
+            "SE",
+            "AI",
+            "OS"
+        ],
+        "Tuesday": [
+            "COA",
+            "SE",
+            "DM",
+            "JAVA",
+            "AI",
+            "DAA",
+            "OS"
+        ],
+        "Wednesday": [
+            "JAVA",
+            "AI",
+            "DAA",
+            "ES",
+            "DM",
+            "OS",
+            "DBMS"
+        ],
+        "Thursday": [
+            "JAVA",
+            "DAA",
+            "JAVA",
+            "SE",
+            "AI",
+            "DBMS",
+            "AI"
+        ],
+        "Friday": [
+            "COA",
+            "DAA",
+            "DM",
+            "DAA",
+            "JAVA",
+            "SE",
+            "AI"
+        ],
+        "Saturday": [
+            "OS",
+            "DAA",
+            "SE",
+            "DBMS",
+            "AI",
+            "SE",
+            "OS"
+        ]
+    }
+}

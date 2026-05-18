@@ -1,0 +1,318 @@
+{
+    "Year1": {
+        "CSM-A": {
+            "Monday": [
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "TRAINING"
+            ],
+            "Tuesday": [
+                "LIBRARY",
+                "CE",
+                "BEE",
+                "SPORTS",
+                "AP",
+                "M2",
+                "MENTORING",
+                "M1"
+            ],
+            "Wednesday": [
+                "FREE",
+                "M1",
+                "AP",
+                "FREE",
+                "BEE",
+                "M2",
+                "CE",
+                "FREE"
+            ],
+            "Thursday": [
+                "CE",
+                "AP_LAB",
+                "AP_LAB",
+                "FREE",
+                "AP",
+                "M1",
+                "BEE",
+                "M2"
+            ],
+            "Friday": [
+                "FREE",
+                "AP",
+                "FREE",
+                "M2",
+                "FREE",
+                "CE",
+                "BEE",
+                "M1"
+            ]
+        },
+        "CSM-B": {
+            "Monday": [
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "TRAINING"
+            ],
+            "Tuesday": [
+                "AP_LAB",
+                "AP_LAB",
+                "AP",
+                "M2",
+                "M1",
+                "CE",
+                "LIBRARY",
+                "BEE"
+            ],
+            "Wednesday": [
+                "BEE_LAB",
+                "BEE_LAB",
+                "BEE",
+                "AP",
+                "CE",
+                "SPORTS",
+                "M2",
+                "M1"
+            ],
+            "Thursday": [
+                "M2",
+                "AP",
+                "BEE",
+                "CE_LAB",
+                "CE_LAB",
+                "M1",
+                "MENTORING",
+                "CE"
+            ],
+            "Friday": [
+                "BEE",
+                "M1",
+                "AP",
+                "FREE",
+                "M2",
+                "CE",
+                "FREE",
+                "FREE"
+            ]
+        },
+        "CSM-C": {
+            "Monday": [
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "TRAINING"
+            ],
+            "Tuesday": [
+                "LIBRARY",
+                "M1",
+                "SPORTS",
+                "CE",
+                "M2",
+                "BEE",
+                "AP",
+                "MENTORING"
+            ],
+            "Wednesday": [
+                "BEE",
+                "AP",
+                "CE",
+                "M1",
+                "AP_LAB",
+                "AP_LAB",
+                "M2",
+                "FREE"
+            ],
+            "Thursday": [
+                "BEE_LAB",
+                "BEE_LAB",
+                "CE",
+                "M1",
+                "BEE",
+                "M2",
+                "FREE",
+                "AP"
+            ],
+            "Friday": [
+                "M2",
+                "FREE",
+                "AP",
+                "CE_LAB",
+                "CE_LAB",
+                "M1",
+                "BEE",
+                "CE"
+            ]
+        }
+    },
+    "Year2": {
+        "CSE-A": {
+            "Monday": [
+                "OS",
+                "COA",
+                "LIBRARY",
+                "DM",
+                "DAA_LAB",
+                "DAA_LAB",
+                "DAA",
+                "AI"
+            ],
+            "Tuesday": [
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "TRAINING"
+            ],
+            "Wednesday": [
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "COA",
+                "DM",
+                "AI",
+                "DAA"
+            ],
+            "Thursday": [
+                "SPORTS",
+                "AI",
+                "DM",
+                "MENTORING",
+                "COA",
+                "DAA",
+                "OS",
+                "FREE"
+            ],
+            "Friday": [
+                "FREE",
+                "COA",
+                "AI",
+                "FREE",
+                "DM",
+                "DAA",
+                "OS",
+                "FREE"
+            ]
+        },
+        "CSE-B": {
+            "Monday": [
+                "AI",
+                "COA",
+                "OS",
+                "DM",
+                "LIBRARY",
+                "DAA",
+                "DAA_LAB",
+                "DAA_LAB"
+            ],
+            "Tuesday": [
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "TRAINING"
+            ],
+            "Wednesday": [
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "COA",
+                "DM",
+                "DAA",
+                "AI"
+            ],
+            "Thursday": [
+                "SPORTS",
+                "DM",
+                "AI",
+                "MENTORING",
+                "COA",
+                "FREE",
+                "OS",
+                "DAA"
+            ],
+            "Friday": [
+                "DM",
+                "DAA",
+                "COA",
+                "AI_LAB",
+                "AI_LAB",
+                "AI",
+                "OS",
+                "FREE"
+            ]
+        },
+        "CSE-C": {
+            "Monday": [
+                "AI",
+                "LIBRARY",
+                "DAA",
+                "OS",
+                "DAA_LAB",
+                "DAA_LAB",
+                "DM",
+                "COA"
+            ],
+            "Tuesday": [
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "TRAINING"
+            ],
+            "Wednesday": [
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "AI",
+                "DM",
+                "DAA",
+                "COA"
+            ],
+            "Thursday": [
+                "SPORTS",
+                "DM",
+                "COA",
+                "DAA",
+                "MENTORING",
+                "OS",
+                "FREE",
+                "AI"
+            ],
+            "Friday": [
+                "DAA",
+                "OS",
+                "DM",
+                "AI_LAB",
+                "AI_LAB",
+                "FREE",
+                "COA",
+                "AI"
+            ]
+        }
+    }
+}

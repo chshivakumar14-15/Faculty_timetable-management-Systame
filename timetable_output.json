@@ -1,0 +1,378 @@
+{
+    "Year1": {
+        "CSM-A": {
+            "Monday": [
+                "\ud83d\udcdd TRAINING (Full Day)",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "Tuesday": [
+                "\ud83d\udcdd TRAINING (Full Day)",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "Wednesday": [
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "M1 (manasa)",
+                "AI (aravind)",
+                "AP LAB (F301,F302)",
+                "LAB"
+            ],
+            "Thursday": [
+                "CE (jaggu)",
+                "AI (aravind)",
+                "M1 (manasa)",
+                "COA (shiva )",
+                "OS (nikhil)",
+                "BEE (srindhi)",
+                "AP LAB (F301,F302)",
+                "LAB"
+            ],
+            "Friday": [
+                "OS (nikhil)",
+                "DAA (uday)",
+                "M2 (charanteja)",
+                "BEE (srindhi)",
+                "AP (sai)",
+                "COA (shiva )",
+                "AP LAB (F301,F302)",
+                "LAB"
+            ],
+            "Saturday": [
+                "BEE (srindhi)",
+                "AP (sai)",
+                "DAA (uday)",
+                "M2 (charanteja)",
+                "OS (nikhil)",
+                "COA (shiva )",
+                "AP LAB (F301,F302)",
+                "LAB"
+            ]
+        },
+        "CSM-B": {
+            "Monday": [
+                "\ud83d\udcdd TRAINING (Full Day)",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "Tuesday": [
+                "\ud83d\udcdd TRAINING (Full Day)",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "Wednesday": [
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "COA (shiva )",
+                "AI (aravind)",
+                "AP LAB (F301,F302)",
+                "LAB"
+            ],
+            "Thursday": [
+                "M1 (manasa)",
+                "OS (nikhil)",
+                "COA (shiva )",
+                "AI (aravind)",
+                "M2 (charanteja)",
+                "DM (kumar)",
+                "AP LAB (F301,F302)",
+                "LAB"
+            ],
+            "Friday": [
+                "OS (nikhil)",
+                "BEE (srindhi)",
+                "DM (kumar)",
+                "M1 (manasa)",
+                "DAA (uday)",
+                "M2 (charanteja)",
+                "AP LAB (F301,F302)",
+                "LAB"
+            ],
+            "Saturday": [
+                "BEE (srindhi)",
+                "DAA (uday)",
+                "M2 (charanteja)",
+                "OS (nikhil)",
+                "AP (sai)",
+                "CE (jaggu)",
+                "AP LAB (F301,F302)",
+                "LAB"
+            ]
+        },
+        "CSM-C": {
+            "Monday": [
+                "\ud83d\udcdd TRAINING (Full Day)",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "Tuesday": [
+                "\ud83d\udcdd TRAINING (Full Day)",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "Wednesday": [
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "OS (nikhil)",
+                "DAA (uday)",
+                "AP LAB (F301,F302)",
+                "LAB"
+            ],
+            "Thursday": [
+                "OS (nikhil)",
+                "AI (aravind)",
+                "M2 (charanteja)",
+                "COA (shiva )",
+                "CE (jaggu)",
+                "M1 (manasa)",
+                "AP LAB (F301,F302)",
+                "LAB"
+            ],
+            "Friday": [
+                "DM (kumar)",
+                "OS (nikhil)",
+                "M2 (charanteja)",
+                "AI (aravind)",
+                "DAA (uday)",
+                "CE (jaggu)",
+                "AP LAB (F301,F302)",
+                "LAB"
+            ],
+            "Saturday": [
+                "M1 (manasa)",
+                "DAA (uday)",
+                "COA (shiva )",
+                "OS (nikhil)",
+                "DM (kumar)",
+                "M2 (charanteja)",
+                "AP LAB (F301,F302)",
+                "LAB"
+            ]
+        }
+    },
+    "Year2": {
+        "CSE-A": {
+            "Monday": [
+                "\ud83d\udcdd TRAINING (Full Day)",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "Tuesday": [
+                "\ud83d\udcdd TRAINING (Full Day)",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "Wednesday": [
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "DAA (uday)",
+                "AI (aravind)",
+                "DAA LAB (F201,F202)",
+                "LAB"
+            ],
+            "Thursday": [
+                "COA (shiva )",
+                "CE (jaggu)",
+                "OS (nikhil)",
+                "AP (sai)",
+                "DAA (uday)",
+                "BEE (srindhi)",
+                "DAA LAB (F201,F202)",
+                "LAB"
+            ],
+            "Friday": [
+                "M2 (charanteja)",
+                "COA (shiva )",
+                "BEE (srindhi)",
+                "OS (nikhil)",
+                "CE (jaggu)",
+                "AI (aravind)",
+                "DAA LAB (F201,F202)",
+                "LAB"
+            ],
+            "Saturday": [
+                "M1 (manasa)",
+                "AI (aravind)",
+                "OS (nikhil)",
+                "BEE (srindhi)",
+                "DM (kumar)",
+                "AP (sai)",
+                "DAA LAB (F201,F202)",
+                "LAB"
+            ]
+        },
+        "CSE-B": {
+            "Monday": [
+                "\ud83d\udcdd TRAINING (Full Day)",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "Tuesday": [
+                "\ud83d\udcdd TRAINING (Full Day)",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "Wednesday": [
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "AP (sai)",
+                "M2 (charanteja)",
+                "DAA LAB (F201,F202)",
+                "LAB"
+            ],
+            "Thursday": [
+                "BEE (srindhi)",
+                "DM (kumar)",
+                "AP (sai)",
+                "AI (aravind)",
+                "OS (nikhil)",
+                "DAA (uday)",
+                "DAA LAB (F201,F202)",
+                "LAB"
+            ],
+            "Friday": [
+                "M1 (manasa)",
+                "M2 (charanteja)",
+                "DAA (uday)",
+                "AP (sai)",
+                "BEE (srindhi)",
+                "CE (jaggu)",
+                "DAA LAB (F201,F202)",
+                "LAB"
+            ],
+            "Saturday": [
+                "COA (shiva )",
+                "M1 (manasa)",
+                "DM (kumar)",
+                "OS (nikhil)",
+                "CE (jaggu)",
+                "AP (sai)",
+                "DAA LAB (F201,F202)",
+                "LAB"
+            ]
+        },
+        "CSE-C": {
+            "Monday": [
+                "\ud83d\udcdd TRAINING (Full Day)",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "Tuesday": [
+                "\ud83d\udcdd TRAINING (Full Day)",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "Wednesday": [
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "TRAINING",
+                "DAA (uday)",
+                "CE (jaggu)",
+                "DAA LAB (F201,F202)",
+                "LAB"
+            ],
+            "Thursday": [
+                "COA (shiva )",
+                "AI (aravind)",
+                "AP (sai)",
+                "M1 (manasa)",
+                "CE (jaggu)",
+                "BEE (srindhi)",
+                "DAA LAB (F201,F202)",
+                "LAB"
+            ],
+            "Friday": [
+                "CE (jaggu)",
+                "M1 (manasa)",
+                "BEE (srindhi)",
+                "AP (sai)",
+                "DAA (uday)",
+                "COA (shiva )",
+                "DAA LAB (F201,F202)",
+                "LAB"
+            ],
+            "Saturday": [
+                "CE (jaggu)",
+                "DM (kumar)",
+                "COA (shiva )",
+                "M2 (charanteja)",
+                "AP (sai)",
+                "AI (aravind)",
+                "DAA LAB (F201,F202)",
+                "LAB"
+            ]
+        }
+    }
+}

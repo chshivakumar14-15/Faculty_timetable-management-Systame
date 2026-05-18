@@ -1,0 +1,378 @@
+{
+    "Year1": {
+        "CSM-A": {
+            "Monday": [
+                "M2 (charanTeja)",
+                "CE (uday)",
+                "DM ()",
+                "COA ()",
+                "BEE (kumar)",
+                "DAA ()",
+                "M1 (manasa)",
+                "OS ()"
+            ],
+            "Tuesday": [
+                "OS ()",
+                "M2 (charanTeja)",
+                "CE (uday)",
+                "DAA ()",
+                "DM ()",
+                "BEE (srinidhi)",
+                "M1 (manasa)",
+                "AI ()"
+            ],
+            "Wednesday": [
+                "BEE (srinidhi)",
+                "DM ()",
+                "AP (shiva)",
+                "OS ()",
+                "M1 (manasa)",
+                "M2 (charanTeja)",
+                "COA ()",
+                "AI ()"
+            ],
+            "Thursday": [
+                "M1 (manasa)",
+                "CE (Jaggu)",
+                "COA ()",
+                "DAA ()",
+                "AI ()",
+                "AP (sai)",
+                "BEE (kumar)",
+                "M2 (charanTeja)"
+            ],
+            "Friday": [
+                "BEE (kumar)",
+                "COA ()",
+                "DM ()",
+                "OS ()",
+                "M2 (charanTeja)",
+                "CE (Jaggu)",
+                "DAA ()",
+                "AI ()"
+            ],
+            "Saturday": [
+                "AI ()",
+                "M2 (charanTeja)",
+                "COA ()",
+                "CE (uday)",
+                "BEE (kumar)",
+                "DAA ()",
+                "DM ()",
+                "OS ()"
+            ]
+        },
+        "CSM-B": {
+            "Monday": [
+                "BEE (srinidhi)",
+                "M1 (manasa)",
+                "OS ()",
+                "DM ()",
+                "COA ()",
+                "M2 (charanTeja)",
+                "CE (uday)",
+                "AI ()"
+            ],
+            "Tuesday": [
+                "OS ()",
+                "DAA ()",
+                "AI ()",
+                "DM ()",
+                "M1 (manasa)",
+                "AP (shiva)",
+                "M2 (charanTeja)",
+                "BEE (kumar)"
+            ],
+            "Wednesday": [
+                "AP (sai)",
+                "DAA ()",
+                "M1 (manasa)",
+                "OS ()",
+                "M2 (charanTeja)",
+                "CE (Jaggu)",
+                "BEE (srinidhi)",
+                "AI ()"
+            ],
+            "Thursday": [
+                "AP (sai)",
+                "AI ()",
+                "DM ()",
+                "BEE (srinidhi)",
+                "COA ()",
+                "OS ()",
+                "CE (uday)",
+                "M1 (manasa)"
+            ],
+            "Friday": [
+                "M1 (manasa)",
+                "DAA ()",
+                "OS ()",
+                "AP (shiva)",
+                "AI ()",
+                "COA ()",
+                "BEE (srinidhi)",
+                "CE (uday)"
+            ],
+            "Saturday": [
+                "CE (Jaggu)",
+                "COA ()",
+                "M2 (charanTeja)",
+                "DAA ()",
+                "BEE (srinidhi)",
+                "OS ()",
+                "M1 (manasa)",
+                "DM ()"
+            ]
+        },
+        "CSM-C": {
+            "Monday": [
+                "COA ()",
+                "BEE (kumar)",
+                "AI ()",
+                "DAA ()",
+                "AP (sai)",
+                "OS ()",
+                "DM ()",
+                "M2 (charanTeja)"
+            ],
+            "Tuesday": [
+                "COA ()",
+                "M2 (charanTeja)",
+                "AI ()",
+                "BEE (srinidhi)",
+                "OS ()",
+                "DM ()",
+                "CE (Jaggu)",
+                "DAA ()"
+            ],
+            "Wednesday": [
+                "CE (Jaggu)",
+                "DM ()",
+                "AI ()",
+                "COA ()",
+                "DAA ()",
+                "BEE (kumar)",
+                "AP (shiva)",
+                "OS ()"
+            ],
+            "Thursday": [
+                "DM ()",
+                "M1 (manasa)",
+                "COA ()",
+                "AI ()",
+                "OS ()",
+                "M2 (charanTeja)",
+                "CE (uday)",
+                "AP (shiva)"
+            ],
+            "Friday": [
+                "COA ()",
+                "M1 (manasa)",
+                "AI ()",
+                "M2 (charanTeja)",
+                "AP (sai)",
+                "OS ()",
+                "CE (uday)",
+                "DM ()"
+            ],
+            "Saturday": [
+                "AP (sai)",
+                "AI ()",
+                "DM ()",
+                "BEE (srinidhi)",
+                "M1 (manasa)",
+                "COA ()",
+                "OS ()",
+                "M2 (charanTeja)"
+            ]
+        }
+    },
+    "Year2": {
+        "CSE-A": {
+            "Monday": [
+                "DM (kumar)",
+                "DAA (Jaggu)",
+                "M2 ()",
+                "BEE ()",
+                "COA (sai)",
+                "AP ()",
+                "OS (NIkhil)",
+                "M1 ()"
+            ],
+            "Tuesday": [
+                "AP ()",
+                "DM (kumar)",
+                "BEE ()",
+                "COA (shiva)",
+                "AI (Aravind)",
+                "CE ()",
+                "DAA (Jaggu)",
+                "OS (NIkhil)"
+            ],
+            "Wednesday": [
+                "DAA (Jaggu)",
+                "COA (shiva)",
+                "BEE ()",
+                "AP ()",
+                "M1 ()",
+                "CE ()",
+                "AI (Aravind)",
+                "OS (NIkhil)"
+            ],
+            "Thursday": [
+                "OS (NIkhil)",
+                "COA (sai)",
+                "M1 ()",
+                "CE ()",
+                "AP ()",
+                "DM (srindhi)",
+                "BEE ()",
+                "DAA (Jaggu)"
+            ],
+            "Friday": [
+                "COA (shiva)",
+                "BEE ()",
+                "M1 ()",
+                "AP ()",
+                "OS (NIkhil)",
+                "AI (Aravind)",
+                "M2 ()",
+                "CE ()"
+            ],
+            "Saturday": [
+                "DAA (uday)",
+                "DM (srindhi)",
+                "AI (Aravind)",
+                "AP ()",
+                "M1 ()",
+                "COA (sai)",
+                "CE ()",
+                "M2 ()"
+            ]
+        },
+        "CSE-B": {
+            "Monday": [
+                "M1 ()",
+                "M2 ()",
+                "DM (kumar)",
+                "OS (NIkhil)",
+                "AP ()",
+                "COA (sai)",
+                "CE ()",
+                "BEE ()"
+            ],
+            "Tuesday": [
+                "CE ()",
+                "M1 ()",
+                "COA (sai)",
+                "BEE ()",
+                "DAA (uday)",
+                "OS (NIkhil)",
+                "DM (kumar)",
+                "AP ()"
+            ],
+            "Wednesday": [
+                "AP ()",
+                "OS (NIkhil)",
+                "BEE ()",
+                "M1 ()",
+                "DAA (uday)",
+                "DM (kumar)",
+                "M2 ()",
+                "CE ()"
+            ],
+            "Thursday": [
+                "BEE ()",
+                "AP ()",
+                "CE ()",
+                "M2 ()",
+                "M1 ()",
+                "AI (Aravind)",
+                "COA (sai)",
+                "OS (NIkhil)"
+            ],
+            "Friday": [
+                "OS (NIkhil)",
+                "COA (shiva)",
+                "M1 ()",
+                "DAA (Jaggu)",
+                "M2 ()",
+                "AP ()",
+                "DM (srindhi)",
+                "BEE ()"
+            ],
+            "Saturday": [
+                "M2 ()",
+                "AP ()",
+                "CE ()",
+                "DM (srindhi)",
+                "BEE ()",
+                "OS (NIkhil)",
+                "DAA (uday)",
+                "COA (sai)"
+            ]
+        },
+        "CSE-C": {
+            "Monday": [
+                "M2 ()",
+                "AP ()",
+                "M1 ()",
+                "AI (Aravind)",
+                "DM (srindhi)",
+                "OS (NIkhil)",
+                "COA (sai)",
+                "CE ()"
+            ],
+            "Tuesday": [
+                "M2 ()",
+                "AI (Aravind)",
+                "BEE ()",
+                "DM (kumar)",
+                "COA (sai)",
+                "CE ()",
+                "AP ()",
+                "DAA (uday)"
+            ],
+            "Wednesday": [
+                "M1 ()",
+                "DAA (uday)",
+                "AP ()",
+                "AI (Aravind)",
+                "CE ()",
+                "BEE ()",
+                "COA (shiva)",
+                "DM (kumar)"
+            ],
+            "Thursday": [
+                "CE ()",
+                "DM (kumar)",
+                "AP ()",
+                "AI (Aravind)",
+                "COA (shiva)",
+                "OS (NIkhil)",
+                "BEE ()",
+                "M1 ()"
+            ],
+            "Friday": [
+                "M2 ()",
+                "CE ()",
+                "BEE ()",
+                "COA (sai)",
+                "AP ()",
+                "OS (NIkhil)",
+                "DAA (Jaggu)",
+                "DM (kumar)"
+            ],
+            "Saturday": [
+                "COA (sai)",
+                "M1 ()",
+                "OS (NIkhil)",
+                "DM (srindhi)",
+                "AI (Aravind)",
+                "M2 ()",
+                "DAA (Jaggu)",
+                "BEE ()"
+            ]
+        }
+    }
+}

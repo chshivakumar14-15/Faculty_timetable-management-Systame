@@ -1,0 +1,19 @@
+{
+    "periods": 8,
+    "lunch": 4,
+    "start_time": "09:10 AM",
+    "duration": 50,
+    "lunch_duration": 40,
+    "year_structure": {
+        "Year1": [
+            "CSM-A",
+            "CSM-B",
+            "CSM-C"
+        ],
+        "Year2": [
+            "CSE-A",
+            "CSE-B",
+            "CSE-C"
+        ]
+    }
+}

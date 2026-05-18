@@ -1,0 +1,176 @@
+{
+    "years": [
+        1,
+        2
+    ],
+    "sections": {
+        "1": [
+            "CSM-A",
+            "CSM-B",
+            "CSM-C"
+        ],
+        "2": [
+            "CSM**-A",
+            "CSM**-B",
+            "CSM**-C"
+        ]
+    },
+    "subject_rules": {
+        "COA": {
+            "weekly_limit": 6,
+            "daily_limit": 1,
+            "max_double_days": 1
+        },
+        "DM": {
+            "weekly_limit": 5,
+            "daily_limit": 1,
+            "max_double_days": 1
+        },
+        "DAA": {
+            "weekly_limit": 6,
+            "daily_limit": 1,
+            "max_double_days": 2
+        },
+        "AI": {
+            "weekly_limit": 7,
+            "daily_limit": 1,
+            "max_double_days": 1
+        },
+        "OS": {
+            "weekly_limit": 6,
+            "daily_limit": 1,
+            "max_double_days": 1
+        },
+        "AP": {
+            "weekly_limit": 6,
+            "daily_limit": 1,
+            "max_double_days": 1
+        },
+        "BEE": {
+            "weekly_limit": 6,
+            "daily_limit": 1,
+            "max_double_days": 1
+        },
+        "M1": {
+            "weekly_limit": 7,
+            "daily_limit": 1,
+            "max_double_days": 2
+        },
+        "M2": {
+            "weekly_limit": 6,
+            "daily_limit": 1,
+            "max_double_days": 2
+        },
+        "CE": {
+            "weekly_limit": 5,
+            "daily_limit": 1,
+            "max_double_days": 2
+        }
+    },
+    "faculty_capacity": {
+        "COA": {
+            "2": [
+                {
+                    "faculty": "shiva",
+                    "sections": 2
+                },
+                {
+                    "faculty": "sai",
+                    "sections": 1
+                }
+            ]
+        },
+        "DM": {
+            "2": [
+                {
+                    "faculty": "kumar",
+                    "sections": 1
+                },
+                {
+                    "faculty": "srindhi",
+                    "sections": 2
+                }
+            ]
+        },
+        "DAA": {
+            "2": [
+                {
+                    "faculty": "uday",
+                    "sections": 2
+                },
+                {
+                    "faculty": "Jaggu",
+                    "sections": 1
+                }
+            ]
+        },
+        "AI": {
+            "2": [
+                {
+                    "faculty": "Aravind",
+                    "sections": 3
+                }
+            ]
+        },
+        "OS": {
+            "2": [
+                {
+                    "faculty": "NIkhil",
+                    "sections": 3
+                }
+            ]
+        },
+        "AP": {
+            "1": [
+                {
+                    "faculty": "sai",
+                    "sections": 2
+                },
+                {
+                    "faculty": "shiva",
+                    "sections": 1
+                }
+            ]
+        },
+        "BEE": {
+            "1": [
+                {
+                    "faculty": "srinidhi",
+                    "sections": 1
+                },
+                {
+                    "faculty": "kumar",
+                    "sections": 2
+                }
+            ]
+        },
+        "M1": {
+            "1": [
+                {
+                    "faculty": "manasa",
+                    "sections": 3
+                }
+            ]
+        },
+        "M2": {
+            "1": [
+                {
+                    "faculty": "charanTeja",
+                    "sections": 3
+                }
+            ]
+        },
+        "CE": {
+            "1": [
+                {
+                    "faculty": "Jaggu",
+                    "sections": 2
+                },
+                {
+                    "faculty": "uday",
+                    "sections": 1
+                }
+            ]
+        }
+    }
+}

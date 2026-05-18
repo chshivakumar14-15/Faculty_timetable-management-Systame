@@ -1,0 +1,100 @@
+{
+    "section_strength": {
+        "(Year1) CSM-A": 60,
+        "(Year1) CSM-B": 60,
+        "(Year1) CSM-C": 60,
+        "(Year2) CSE-A": 60,
+        "(Year2) CSE-B": 60,
+        "(Year2) CSE-C": 60
+    },
+    "lab_infrastructure": {
+        "DAA": {
+            "years": [
+                2
+            ],
+            "rooms": [
+                {
+                    "room_no": "F201",
+                    "capacity": 30
+                },
+                {
+                    "room_no": "F202",
+                    "capacity": 30
+                }
+            ],
+            "full_section": "no"
+        },
+        "AI": {
+            "years": [
+                2
+            ],
+            "rooms": [
+                {
+                    "room_no": "F203",
+                    "capacity": 30
+                },
+                {
+                    "room_no": "F204",
+                    "capacity": 30
+                }
+            ],
+            "full_section": "no"
+        },
+        "SDC": {
+            "years": [
+                2
+            ],
+            "rooms": [
+                {
+                    "room_no": "F205",
+                    "capacity": 60
+                }
+            ],
+            "full_section": "yes"
+        },
+        "AP": {
+            "years": [
+                1
+            ],
+            "rooms": [
+                {
+                    "room_no": "F301",
+                    "capacity": 30
+                },
+                {
+                    "room_no": "F302",
+                    "capacity": 30
+                }
+            ],
+            "full_section": "no"
+        },
+        "BEE": {
+            "years": [
+                1
+            ],
+            "rooms": [
+                {
+                    "room_no": "F201",
+                    "capacity": 30
+                },
+                {
+                    "room_no": "F202",
+                    "capacity": 30
+                }
+            ],
+            "full_section": "no"
+        },
+        "CE": {
+            "years": [
+                1
+            ],
+            "rooms": [
+                {
+                    "room_no": "F303",
+                    "capacity": 60
+                }
+            ],
+            "full_section": "yes"
+        }
+    }
+}

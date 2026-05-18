@@ -1,0 +1,53 @@
+{
+    "years": [
+        1,
+        2
+    ],
+    "activities": {
+        "LIBRARY": {
+            "faculty": "pavan",
+            "weekly_limit": 1
+        },
+        "SPORTS": {
+            "faculty": "satish",
+            "weekly_limit": 1
+        },
+        "MENTORING": {
+            "faculty": "srindhi",
+            "weekly_limit": 1
+        }
+    },
+    "merge_allowed": [
+        [
+            "LIBRARY",
+            "SPORTS",
+            "MENTORING"
+        ],
+        [
+            "LIBRARY",
+            "SPORTS",
+            "MENTORING"
+        ]
+    ],
+    "training": {
+        "enabled": true,
+        "details": [
+            {
+                "year": 2,
+                "day": "Tuesday",
+                "type": "full"
+            },
+            {
+                "year": 2,
+                "day": "Wednesday",
+                "type": "half",
+                "half": "morning"
+            },
+            {
+                "year": 1,
+                "day": "Monday",
+                "type": "full"
+            }
+        ]
+    }
+}

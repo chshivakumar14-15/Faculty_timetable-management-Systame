@@ -1,0 +1,8 @@
+{
+    "saturday_working": "yes",
+    "start_time": "9:10 AM",
+    "period_duration": 50,
+    "periods_per_day": 7,
+    "lunch_time": "12:40 PM",
+    "lunch_duration": 40
+}

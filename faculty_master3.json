@@ -1,0 +1,203 @@
+{
+    "faculty_db": {
+        "FAC1001": "shiva",
+        "FAC1002": "kumar",
+        "FAC1003": "aravind",
+        "FAC1004": "uday",
+        "FAC1005": "nikhil",
+        "FAC1006": "sai",
+        "FAC1007": "srinidhi",
+        "FAC1008": "manasa",
+        "FAC1009": "charanteja",
+        "FAC1010": "jaggu",
+        "FAC1011": "srikar",
+        "FAC1012": "parmod",
+        "FAC1013": "praneeth",
+        "FAC1014": "uday",
+        "FAC1015": "srilatha",
+        "FAC1016": "varun",
+        "FAC1017": "swamy",
+        "FAC1018": "srindhi",
+        "FAC1019": "Rishi",
+        "FAC1020": "shiva ",
+        "FAC1021": "shva"
+    },
+    "subject_faculty": {
+        "COA": {
+            "years": [
+                2
+            ],
+            "faculty_distribution": [
+                {
+                    "faculty_id": "FAC1020",
+                    "load": 2
+                },
+                {
+                    "faculty_id": "FAC1006",
+                    "load": 1
+                }
+            ]
+        },
+        "DM": {
+            "years": [
+                2
+            ],
+            "faculty_distribution": [
+                {
+                    "faculty_id": "FAC1002",
+                    "load": 1
+                },
+                {
+                    "faculty_id": "FAC1007",
+                    "load": 2
+                }
+            ]
+        },
+        "AI": {
+            "years": [
+                2
+            ],
+            "faculty_distribution": [
+                {
+                    "faculty_id": "FAC1003",
+                    "load": 3
+                }
+            ]
+        },
+        "DAA": {
+            "years": [
+                2
+            ],
+            "faculty_distribution": [
+                {
+                    "faculty_id": "FAC1004",
+                    "load": 2
+                },
+                {
+                    "faculty_id": "FAC1010",
+                    "load": 1
+                }
+            ]
+        },
+        "OS": {
+            "years": [
+                2
+            ],
+            "faculty_distribution": [
+                {
+                    "faculty_id": "FAC1005",
+                    "load": 1
+                }
+            ]
+        },
+        "AP": {
+            "years": [
+                1
+            ],
+            "faculty_distribution": [
+                {
+                    "faculty_id": "FAC1006",
+                    "load": 2
+                },
+                {
+                    "faculty_id": "FAC1001",
+                    "load": 1
+                }
+            ]
+        },
+        "BEE": {
+            "years": [
+                1
+            ],
+            "faculty_distribution": [
+                {
+                    "faculty_id": "FAC1018",
+                    "load": 1
+                },
+                {
+                    "faculty_id": "FAC1002",
+                    "load": 2
+                }
+            ]
+        },
+        "M1": {
+            "years": [],
+            "faculty_distribution": [
+                {
+                    "faculty_id": "FAC1008",
+                    "load": 3
+                }
+            ]
+        },
+        "M2": {
+            "years": [
+                1
+            ],
+            "faculty_distribution": [
+                {
+                    "faculty_id": "FAC1009",
+                    "load": 3
+                }
+            ]
+        },
+        "CE": {
+            "years": [
+                1
+            ],
+            "faculty_distribution": [
+                {
+                    "faculty_id": "FAC1010",
+                    "load": 2
+                },
+                {
+                    "faculty_id": "FAC1004",
+                    "load": 1
+                }
+            ]
+        }
+    },
+    "lab_faculty": {
+        "DAA": {
+            "years": [
+                2
+            ],
+            "main_faculty": "FAC1004",
+            "assistant_faculty": "FAC1011"
+        },
+        "AI": {
+            "years": [
+                2
+            ],
+            "main_faculty": "FAC1003",
+            "assistant_faculty": "FAC1012"
+        },
+        "SDC": {
+            "years": [
+                2
+            ],
+            "main_faculty": "FAC1019",
+            "assistant_faculty": "FAC1004"
+        },
+        "AP": {
+            "years": [
+                1
+            ],
+            "main_faculty": "FAC1006",
+            "assistant_faculty": "FAC1015"
+        },
+        "BEE": {
+            "years": [
+                1
+            ],
+            "main_faculty": "FAC1016",
+            "assistant_faculty": null
+        },
+        "CE": {
+            "years": [
+                1
+            ],
+            "main_faculty": "FAC1010",
+            "assistant_faculty": "FAC1017"
+        }
+    }
+}
